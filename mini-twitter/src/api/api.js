@@ -1,4 +1,6 @@
 const BASE_URL = "http://localhost:3000";
+app.get("/api/health", (req, res) => res.json({ status: "ok" }));
+
 
 export const getAllPosts = async () => {
   try {
@@ -55,4 +57,6 @@ export const createNewComment = async (postId, newCommentData) => {
   } catch (error) {
     console.error(error);
   }
+  module.exports = app;
+
 };
